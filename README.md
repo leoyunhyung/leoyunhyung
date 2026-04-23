@@ -32,7 +32,7 @@
 **Database** PostgreSQL · MySQL · Redis  
 **Infra** AWS (EB, S3, SQS) · Docker · Nginx · GitHub Actions · Sentry  
 **비동기** Celery + AWS SQS · Celery Beat  
-**외부 연동** 토스페이먼츠 · PayPal · 포트원 · Gate.io API · Claude API · Sendbird · FCM
+**외부 연동** 토스페이먼츠 · 포트원 · Gate.io API · Claude API · Sendbird · FCM
 
 ---
 
